@@ -1,6 +1,6 @@
 {
   "name": "@palindromepay/sdk",
-  "version": "3.0.3",
+  "version": "3.0.4",
   "description": "TypeScript SDK for PalindromePay - Secure blockchain escrow with outcome-bound 2-of-3 multisig and buyer/seller protection",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
